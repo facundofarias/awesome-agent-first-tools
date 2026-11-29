@@ -59,6 +59,7 @@ Turn the live web into structured data an agent can act on.
 - [Browserbase](https://browserbase.com) - Headless browser infrastructure for agents, with [Stagehand](https://stagehand.dev) for AI-driven browser actions.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server exposing a real browser to agents via structured accessibility snapshots.
 - [browser-use](https://github.com/browser-use/browser-use) - Library that lets agents control a browser through natural-language tasks.
+- [OpenData Best](https://ai.opendata.best) - Hosted MCP server and x402 API that return live public web data (products and prices, hotels, jobs, property listings, local businesses) from 114 sites as structured rows, one per entity. *(Disclosure: submitted by its maintainer.)*
 
 ## Code Execution & Sandboxes
 

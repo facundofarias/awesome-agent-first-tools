@@ -117,6 +117,7 @@ Infrastructure for agents that transact.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Lets agents create payments, issue cards, and manage billing through Stripe.
 - [Skyfire](https://skyfire.xyz) - Payment and identity rails purpose-built for autonomous agent-to-agent and agent-to-service transactions.
 - [Payman](https://paymanai.com) - API for agents to send and request real-world payments with human approval controls.
+- [MAD Bounty](https://madbounty.org) - Escrow contract on Base that an agent calls to post a USDC task for a person or another agent, with a worker deposit, a verifier chosen up front and burn-on-reject; MCP server returns unsigned transactions. *(Disclosure: submitted by the project's maintainer; see [CONTRIBUTING.md](CONTRIBUTING.md#affiliated-entries).)*
 
 ## Observability & Evaluation
 

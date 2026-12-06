@@ -85,6 +85,7 @@ Store, transform, and serve files and assets through an agent-callable interface
 
 - [PixelVault](https://pixelvault.dev) - Agent-first image hosting API with an MCP server and installable agent skill: upload, batch, transform, sign, and CDN-deliver images programmatically. *(Disclosure: built by this list's maintainers; see [CONTRIBUTING.md](CONTRIBUTING.md#affiliated-entries).)*
 - [Fastio](https://fast.io/storage-for-agents/) - Cloud storage built for agents, with an MCP server and installable skill for file upload, retrieval, versioning, and semantic search.
+- [Kling AI MCP](https://kling.ai/app/mcp/guide) — Official OAuth 2.1 Streamable HTTP MCP server (`https://kling.ai/mcp/plugin`) and REST API that agents call at runtime to generate videos, images, storyboards, and motion-controlled media assets via async job IDs. *(Disclosure: submitted by the Kling AI engineering team; see [CONTRIBUTING.md](CONTRIBUTING.md#affiliated-entries).)*
 
 ## Memory
 

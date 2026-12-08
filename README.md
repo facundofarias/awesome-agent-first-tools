@@ -117,6 +117,7 @@ Infrastructure for agents that transact.
 - [Stripe Agent Toolkit](https://github.com/stripe/ai) - Lets agents create payments, issue cards, and manage billing through Stripe.
 - [Skyfire](https://skyfire.xyz) - Payment and identity rails purpose-built for autonomous agent-to-agent and agent-to-service transactions.
 - [Payman](https://paymanai.com) - API for agents to send and request real-world payments with human approval controls.
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - Ed25519-signed spend-only API (OpenAPI 3.0.3) and MIT-licensed MCP servers (`https://github.com/IMBAwallet/agent-mcp`) giving autonomous agents prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero withdrawal endpoints.
 
 ## Observability & Evaluation
 

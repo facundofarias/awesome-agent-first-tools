@@ -93,6 +93,7 @@ Persistent state and recall across sessions, built for LLMs.
 - [Mem0](https://mem0.ai) - Memory layer that extracts, stores, and retrieves per-user/agent facts across conversations.
 - [Zep](https://getzep.com) - Long-term memory and a temporal knowledge graph for agents, with fast retrieval.
 - [Letta](https://letta.com) - Stateful agents server (formerly MemGPT) with self-editing memory that persists beyond the context window.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Auth & Tool-Calling Infrastructure
 

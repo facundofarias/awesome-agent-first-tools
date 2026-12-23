@@ -59,6 +59,7 @@ Turn the live web into structured data an agent can act on.
 - [Browserbase](https://browserbase.com) - Headless browser infrastructure for agents, with [Stagehand](https://stagehand.dev) for AI-driven browser actions.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server exposing a real browser to agents via structured accessibility snapshots.
 - [browser-use](https://github.com/browser-use/browser-use) - Library that lets agents control a browser through natural-language tasks.
+- [CleanRead API](https://api.market/store/moxweb3/cleanread-api) - Convert any webpage or 10-URL batch into clean, ad-free markdown and heading-aware RAG chunks via REST or MCP.
 
 ## Code Execution & Sandboxes
 

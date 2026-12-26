@@ -125,6 +125,7 @@ Trace, debug, and score how agents use their tools.
 - [Langfuse](https://langfuse.com) - Open-source tracing, evals, and analytics for LLM and agent applications.
 - [Helicone](https://helicone.ai) - Observability proxy that logs, caches, and monitors agent LLM/tool calls with one header. *(Maintenance mode after Mintlify acquisition, 2026.)*
 - [Braintrust](https://braintrust.dev) - Evaluation and monitoring platform for iterating on agent and LLM behavior.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Lets a running agent request measurements for an AI answer and read structured signals and provenance with a NeoMundi API key. *(Submitted by the maintainers with AI assistance.)*
 
 ## Contributing
 
